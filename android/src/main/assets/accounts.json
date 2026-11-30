@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T17:42:30.849357+00:00",
-  "updated_at_epoch": 1795974150,
-  "updated_at_display": "29.11.2026 17:42 UTC",
+  "updated_at": "2026-11-30T00:00:05.300716+00:00",
+  "updated_at_epoch": 1795996805,
+  "updated_at_display": "30.11.2026 00:00 UTC",
   "total_accounts": 400,
-  "total_coins": 280810,
-  "total_minutes": 5164,
+  "total_coins": 280860,
+  "total_minutes": 5165,
   "accounts": [
     {
       "username": "gamasek23",
@@ -4154,6 +4154,19 @@
       "bookmarklet": "javascript:(function(){var u={\"id\": \"0f172864-904d-4688-98a9-08e5c94304a2\", \"hashed_token\": \"74TKIT84li7zjn5Rfj2zR2GrRL59ywLQTO7lpGd0VmY=\", \"email\": \"MrMax938\", \"username\": \"MrMax938\"};localStorage.setItem('user',JSON.stringify(u));sessionStorage.setItem('user',JSON.stringify(u));alert('✅ Свап на: MrMax938');location.href='https://thundr.com';})();"
     },
     {
+      "username": "SamuraiSpecter689",
+      "password": "ugIYgdGdiD8au0",
+      "balance": 595,
+      "minutes": 11,
+      "streak": 35,
+      "is_jackpot": true,
+      "available": false,
+      "next_reset_at": "2026-12-01T00:00:00Z",
+      "user_id": "ada4b457-209c-4985-8b86-f76ca50824a4",
+      "hashed_token": "/X0BC+d7iLCO51n00lzqNkK2D5PN2GTiiiBthHtbekM=",
+      "bookmarklet": "javascript:(function(){var u={\"id\": \"ada4b457-209c-4985-8b86-f76ca50824a4\", \"hashed_token\": \"/X0BC+d7iLCO51n00lzqNkK2D5PN2GTiiiBthHtbekM=\", \"email\": \"SamuraiSpecter689\", \"username\": \"SamuraiSpecter689\"};localStorage.setItem('user',JSON.stringify(u));sessionStorage.setItem('user',JSON.stringify(u));alert('✅ Свап на: SamuraiSpecter689');location.href='https://thundr.com';})();"
+    },
+    {
       "username": "SilverDragon265",
       "password": "ugIYgdGdiD8au0",
       "balance": 595,
@@ -4594,19 +4607,6 @@
       "user_id": "118cac80-5d1d-4831-8e88-95c36989046b",
       "hashed_token": "pDf7Fc6hZrIQRTOkN1kdOGNRiJb39AstKuKlT1VuawU=",
       "bookmarklet": "javascript:(function(){var u={\"id\": \"118cac80-5d1d-4831-8e88-95c36989046b\", \"hashed_token\": \"pDf7Fc6hZrIQRTOkN1kdOGNRiJb39AstKuKlT1VuawU=\", \"email\": \"MegaTitan331\", \"username\": \"MegaTitan331\"};localStorage.setItem('user',JSON.stringify(u));sessionStorage.setItem('user',JSON.stringify(u));alert('✅ Свап на: MegaTitan331');location.href='https://thundr.com';})();"
-    },
-    {
-      "username": "SamuraiSpecter689",
-      "password": "ugIYgdGdiD8au0",
-      "balance": 545,
-      "minutes": 10,
-      "streak": 34,
-      "is_jackpot": false,
-      "available": false,
-      "next_reset_at": "2026-11-30T00:00:00Z",
-      "user_id": "ada4b457-209c-4985-8b86-f76ca50824a4",
-      "hashed_token": "/X0BC+d7iLCO51n00lzqNkK2D5PN2GTiiiBthHtbekM=",
-      "bookmarklet": "javascript:(function(){var u={\"id\": \"ada4b457-209c-4985-8b86-f76ca50824a4\", \"hashed_token\": \"/X0BC+d7iLCO51n00lzqNkK2D5PN2GTiiiBthHtbekM=\", \"email\": \"SamuraiSpecter689\", \"username\": \"SamuraiSpecter689\"};localStorage.setItem('user',JSON.stringify(u));sessionStorage.setItem('user',JSON.stringify(u));alert('✅ Свап на: SamuraiSpecter689');location.href='https://thundr.com';})();"
     },
     {
       "username": "LordFelix279",
